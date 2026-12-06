@@ -1,0 +1,6 @@
+{
+  "name": "KAOSS-FM1 Studio",
+  "description": "Emulador 3D M-VAVE FM-1 com biblioteca de firmwares (LOOM-8, Felucca, SLOOP, X0X), Touchpad XY Korg Kaossilator, controles por knobs, tela touch interativa, Web MIDI e mapeamento Gaomon 1060 Pro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

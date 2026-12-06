@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Orbitron', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0a0b0e;
+    color: #e2e8f0;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Brushed Anodized Hardware Chassis */
+.hw-chassis {
+  background: linear-gradient(165deg, #1b1d24 0%, #111318 55%, #0b0c10 100%);
+  border: 1px solid #2b2f3c;
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.72),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.hw-subpanel {
+  background: #12141a;
+  border: 1px solid #252834;
+}
+
+.kaoss-stripe {
+  background: linear-gradient(90deg, #dc2626 0%, #f59e0b 50%, #dc2626 100%);
+}
+
+/* Tactile Hardware Buttons */
+.hw-btn {
+  background: linear-gradient(180deg, #272a34 0%, #191b22 100%);
+  border: 1px solid #393d4b;
+  box-shadow: 0 2px 0 #07080b;
+  transition: transform 0.08s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.hw-btn:hover {
+  border-color: #54596d;
+}
+
+.hw-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 #07080b;
+}
+
+.hw-btn-amber {
+  background: linear-gradient(180deg, #78350f 0%, #451a03 100%);
+  border-color: #f59e0b;
+  color: #fef3c7;
+  box-shadow: 0 2px 0 #07080b, 0 0 12px rgba(245, 158, 11, 0.28);
+}
+
+.hw-btn-red {
+  background: linear-gradient(180deg, #7f1d1d 0%, #450a0a 100%);
+  border-color: #ef4444;
+  color: #fee2e2;
+  box-shadow: 0 2px 0 #07080b, 0 0 12px rgba(239, 68, 68, 0.28);
+}
+
+.hw-btn-emerald {
+  background: linear-gradient(180deg, #14532d 0%, #052e16 100%);
+  border-color: #22c55e;
+  color: #dcfce7;
+  box-shadow: 0 2px 0 #07080b, 0 0 12px rgba(34, 197, 94, 0.28);
+}
+
+/* Touch LCD Glass Bezel */
+.lcd-bezel {
+  background: #060709;
+  border: 2px solid #2c303d;
+  box-shadow: inset 0 0 28px rgba(0, 0, 0, 0.95);
+}
+
+.lcd-scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.018) 0px,
+    rgba(255, 255, 255, 0.018) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+/* Touchpad Frame */
+.touchpad-frame {
+  background: #08090c;
+  border: 2px solid #323645;
+  box-shadow: inset 0 0 32px rgba(0, 0, 0, 0.95);
+  touch-action: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #101217;
+}
+::-webkit-scrollbar-thumb {
+  background: #2f3340;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #464c5f;
+}
